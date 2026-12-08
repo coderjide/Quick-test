@@ -1,52 +1,102 @@
-.parent1{
+header{
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    background-color: yellow;
-    font-size: 15px;
-    gap: 5px;
-    color: black;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(210, 147, 11);
+    padding: 20px;
+    background-color: #572121;
 }
 
-.Ourmenu{
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+.parent{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4a506;
+}
+
+.container1{
     display: flex;
     flex-direction: column;
-    background-color: brown;
-    margin: 10px;
-    gap: 5px;
+    background-color: #ecdabd;
+    align-items: center;
+    min-height: 150px;
+    gap: 15px;
+    padding: 10px;
 }
 
-.menu1{
-    flex: 1;
-    justify-content: center;
-    background-color: green;
-    margin: 10px;
-    color: black;
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ecdabd;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
 }
 
-.menu2{
-    flex: 1;
-    justify-content: center;
-    background-color: green;
-    margin: 10px;
-    color: black;
+.box1{
+   flex: 1;
+   font-size: 15px;
+   min-height: 100px;
+   background-color: #ffffff;
+   border: 5px solid #624d28;
+
 }
 
-.menu3{
+.box2{
     flex: 1;
-    justify-content: center;
-    background-color: green;
-    margin: 10px;
-    color: black;
+   font-size: 15px;
+   min-height: 100px;
+   background-color: #ffffff;
+   border: 5px solid #624d28;
+}
+
+.box3{
+   flex: 1;
+   font-size: 15px;
+   min-height: 100px;
+   background-color: #ffffff;
+   border: 5px solid #624d28;
 }
 
 .footer{
-    Background-color: brown;
-    
+    display: flex;
+    font-size: 10px;
+    background-color: #572121; 
+    color: white;
+    min-height: 50px;
+    justify-content: center;
+    align-items: center;
 }
 
 @media(min-width: 768px){
-    .Ourmenu{
+    header{
+        align-items: center;
         flex-direction: row;
     }
+
+.parent{
+    flex-direction: column;
+}
+
+.container1{
+    display: flex;
+    flex-direction: row;
+}
+
+.container{
+    flex-direction: row;
+}
 }
