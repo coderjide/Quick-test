@@ -1,3 +1,7 @@
+body{
+    min-height: 100vh;
+}
+
 header{
     display: flex;
     flex-direction: column;
@@ -41,7 +45,7 @@ nav a{
     flex-direction: column;
     align-items: center;
     background-color: #ecdabd;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     gap: 20px;
 }
@@ -52,6 +56,10 @@ nav a{
    min-height: 100px;
    background-color: #ffffff;
    border: 5px solid #624d28;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
 }
 
 .footer{
